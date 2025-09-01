@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Graphic & Embeded Tags</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    body {
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+    video.bg-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+        filter: brightness(0.6);
+    }
+
+    nav {
+        position: fixed;
+        top: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        padding: 15px 0;
+        text-align: center;
+        z-index: 1000;
+        backdrop-filter: blur(10px);
+    }
+    nav ul {
+        list-style: none;
+    }
+    nav ul li {
+        display: inline-block;
+        margin: 0 20px;
+    }
+    nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: bold;
+        transition: color 0.3s ease;
+    }
+    nav ul li a:hover {
+        color: #00d4ff;
+    }
+
+    section {
+        padding: 120px 20px 40px;
+    }
+
+    figure {
+        margin: 40px auto;
+        width: 320px;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 15px;
+        border-radius: 15px;
+        backdrop-filter: blur(5px);
+    }
+    figure img {
+        width: 100%;
+        border-radius: 10px;
+    }
+    figcaption {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+    iframe {
+        max-width: 90%;
+        border-radius: 15px;
+        margin: 20px auto;
+        display: block;
+    }
+
+    audio {
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+    <video class="bg-video" src="./Audio.mp4" autoplay loop muted></video>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section id="home">
+        <h1>Welcome to My Awesome Page</h1>
+        <p>Enjoy the beautiful background video and amazing content below.</p>
+        <audio src="./video.mp3" controls></audio>
+    </section>
+
+    <figure>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnF-9MqUDzNEnx6gVmFOatlpY_TdXJ_CReA&s" alt="Nature Image">
+        <figcaption>Nature Image</figcaption>
+    </figure>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Ftcdsx8_-xg?si=1G0rlW4qrobq-35i" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d15647.410535394592!2d77.71086795!3d11.345472549999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1756475999542!5m2!1sen!2sin" width="600" height="450" allowfullscreen loading="lazy"></iframe>
+    <iframe src="https://www.pexels.com/" width="100%" height="500"></iframe>
+</body>
+</html>
